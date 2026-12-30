@@ -69,7 +69,7 @@ const Register = () => {
                 .then(imgData => {
                     console.log(imgData);
                     if (imgData.success) {
-                        axios.post(`https://din-social-media-server.vercel.app/users`, {
+                        axios.post(`https://din-social-media-server-tawny.vercel.app/users`, {
                             name: name,
                             email: email,
                             profileImage: imgData?.data.url,
@@ -95,7 +95,7 @@ const Register = () => {
 
     const saveUser = (name, email) => {
 
-        axios.post(`https://din-social-media-server.vercel.app/users`, {
+        axios.post(`https://din-social-media-server-tawny.vercel.app/users`, {
             name: name,
             email: email,
         })
